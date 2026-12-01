@@ -1,6 +1,5 @@
 
 * {
-  background-color: #202124;
   margin: 0;
   padding: 0;
   box-sizing: border-box;
@@ -9,61 +8,142 @@
 body {
   font-family: Arial, sans-serif;
   background: #f1f5f9;
+  color: #1e293b;
 }
 
 .container {
-  max-width: 600px;
-  margin: 50px auto;
+  max-width: 750px;
+  margin: 40px auto;
   padding: 25px;
-  background-color: white;
-  border-radius: 10px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
 }
 
-h1, h2 {
+h1 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+h2 {
+  margin: 20px 0;
+}
+
+.counter {
+  display: flex;
+  justify-content: space-around;
+  gap: 10px;
+  padding: 15px;
   margin-bottom: 20px;
-  background-color: #ffffff;
+  background: #e0f2fe;
+  border-radius: 8px;
 }
 
 .form {
   display: flex;
+  flex-wrap: wrap;
   gap: 10px;
-  margin-bottom: 25px;
-  background-color: #ffffff;
+  margin-bottom: 20px;
 }
 
 input {
   flex: 1;
+  min-width: 150px;
   padding: 12px;
-  border: 1px solid #ccc;
-  border-radius: 5px;
-  background-color: #ffffff;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  outline: none;
+}
+
+input:focus {
+  border-color: #2563eb;
 }
 
 button {
   padding: 10px 15px;
   border: none;
-  border-radius: 5px;
+  border-radius: 6px;
   background: #2563eb;
   color: white;
   cursor: pointer;
+}
+
+button:hover {
+  opacity: 0.85;
+}
+
+.cancel {
+  background: #64748b;
+}
+
+.navigation {
+  display: flex;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+.navigation button {
+  background: #64748b;
+}
+
+.navigation button.active {
+  background: #2563eb;
+}
+
+.search {
+  width: 100%;
+  margin-bottom: 10px;
 }
 
 .student {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: 12px;
-  margin-bottom: 10px;
-  background-color: #ffffff;
-  border-radius: 5px;
+  gap: 15px;
+  padding: 15px;
+  margin-bottom: 12px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
 }
 
-.student button {
-  margin-left: 5px;
+.student-info {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  overflow-wrap: anywhere;
 }
-p {
-  background: #ffffff;
+
+.student-info small {
+  color: #64748b;
 }
-#bl{
-  background-color: #ffffff;
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.delete {
+  background: #dc2626;
+}
+
+.restore {
+  background: #16a34a;
+}
+
+@media (max-width: 550px) {
+  .container {
+    margin: 15px;
+    padding: 15px;
+  }
+
+  .student {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .counter {
+    flex-direction: column;
+  }
 }
